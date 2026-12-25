@@ -1,0 +1,6 @@
+{
+  "name": "Sabo Helper",
+  "description": "AI-powered dual-mode assistant for customers and shop owners with real nearby shops, instant billing, expiry alerts, digital khata, and optional cloud sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
